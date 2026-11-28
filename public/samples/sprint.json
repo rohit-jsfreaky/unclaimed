@@ -1,0 +1,1299 @@
+{
+ "scikit-learn/scikit-learn": {
+  "repo": {
+   "full_name": "scikit-learn/scikit-learn",
+   "description": "scikit-learn: machine learning in Python",
+   "language": "Python",
+   "stargazers_count": 68356,
+   "html_url": "https://github.com/scikit-learn/scikit-learn"
+  },
+  "community": {
+   "files": {
+    "contributing": {
+     "url": "https://api.github.com/repos/scikit-learn/scikit-learn/contents/CONTRIBUTING.md",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/blob/main/CONTRIBUTING.md"
+    }
+   }
+  },
+  "labelled": {
+   "total_count": 169
+  },
+  "free": {
+   "total_count": 88,
+   "items": [
+    {
+     "number": 35497,
+     "title": "Fix broken links in the documentation",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/35497",
+     "comments": 2,
+     "created_at": "2026-11-23T15:43:40Z",
+     "labels": [
+      {
+       "name": "Sprint"
+      },
+      {
+       "name": "good first issue"
+      },
+      {
+       "name": "Needs Decision"
+      },
+      {
+       "name": "Meta-issue"
+      }
+     ]
+    },
+    {
+     "number": 29133,
+     "title": "FEAT Allow the vector-form representation of symetric distance matrices as input",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/29133",
+     "comments": 8,
+     "created_at": "2024-05-29T23:33:57Z",
+     "labels": [
+      {
+       "name": "New Feature"
+      },
+      {
+       "name": "Performance"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "Hard"
+      }
+     ]
+    },
+    {
+     "number": 27882,
+     "title": "[RFC] Varying the number of outputs considered for splitting in Multi Output Decision Trees",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/27882",
+     "comments": 9,
+     "created_at": "2023-12-01T00:10:10Z",
+     "labels": [
+      {
+       "name": "New Feature"
+      },
+      {
+       "name": "help wanted"
+      }
+     ]
+    },
+    {
+     "number": 23180,
+     "title": "Investigate SAG/SAGA solver",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/23180",
+     "comments": 10,
+     "created_at": "2022-04-21T15:42:38Z",
+     "labels": [
+      {
+       "name": "Bug"
+      },
+      {
+       "name": "Moderate"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "module:linear_model"
+      }
+     ]
+    },
+    {
+     "number": 22881,
+     "title": "Improve tests to make them run on variously typed data using the `global_dtype` fixture",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/22881",
+     "comments": 13,
+     "created_at": "2022-03-17T14:24:34Z",
+     "labels": [
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "Hard"
+      },
+      {
+       "name": "module:test-suite"
+      },
+      {
+       "name": "Meta-issue"
+      },
+      {
+       "name": "float32"
+      }
+     ]
+    },
+    {
+     "number": 21665,
+     "title": "Mean Standardized Log Loss (MSLL) for uncertainty aware regression models",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/21665",
+     "comments": 17,
+     "created_at": "2021-11-14T13:24:14Z",
+     "labels": [
+      {
+       "name": "New Feature"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "module:gaussian_process"
+      },
+      {
+       "name": "module:metrics"
+      }
+     ]
+    },
+    {
+     "number": 20132,
+     "title": "Alternative solvers for QuantileRegressor",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/20132",
+     "comments": 20,
+     "created_at": "2021-05-25T12:11:03Z",
+     "labels": [
+      {
+       "name": "New Feature"
+      },
+      {
+       "name": "Moderate"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "module:linear_model"
+      }
+     ]
+    },
+    {
+     "number": 20032,
+     "title": "LatentDirichletAllocation uses inconsistent normalization for test perplexity in the components_ variable",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/20032",
+     "comments": 2,
+     "created_at": "2021-05-03T17:53:10Z",
+     "labels": [
+      {
+       "name": "Bug"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "module:decomposition"
+      }
+     ]
+    },
+    {
+     "number": 19066,
+     "title": "BallTree query match time is O(n) not O(log(n))",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/19066",
+     "comments": 18,
+     "created_at": "2020-12-23T22:29:08Z",
+     "labels": [
+      {
+       "name": "Bug"
+      },
+      {
+       "name": "Performance"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "module:neighbors"
+      }
+     ]
+    },
+    {
+     "number": 18540,
+     "title": "RandomForestRegressor quantile Criterion",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/18540",
+     "comments": 5,
+     "created_at": "2020-10-06T06:22:58Z",
+     "labels": [
+      {
+       "name": "New Feature"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "module:ensemble"
+      }
+     ]
+    },
+    {
+     "number": 18530,
+     "title": "Are predictions on scikit-learn models thread-safe?",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/18530",
+     "comments": 10,
+     "created_at": "2020-10-04T14:38:56Z",
+     "labels": [
+      {
+       "name": "Documentation"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "module:test-suite"
+      }
+     ]
+    },
+    {
+     "number": 18205,
+     "title": "max_iter limit argument inconsistencies between solvers.",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/18205",
+     "comments": 13,
+     "created_at": "2020-08-19T20:21:17Z",
+     "labels": [
+      {
+       "name": "Enhancement"
+      },
+      {
+       "name": "help wanted"
+      }
+     ]
+    },
+    {
+     "number": 18017,
+     "title": "Implement scorers that evaluate return_std",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/18017",
+     "comments": 10,
+     "created_at": "2020-07-28T03:06:56Z",
+     "labels": [
+      {
+       "name": "New Feature"
+      },
+      {
+       "name": "help wanted"
+      }
+     ]
+    },
+    {
+     "number": 17798,
+     "title": "[0.23.1] AdaBoostRegressor failes on arm(rhel) processors",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/17798",
+     "comments": 1,
+     "created_at": "2020-07-01T00:55:28Z",
+     "labels": [
+      {
+       "name": "Bug"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "module:ensemble"
+      },
+      {
+       "name": "arch:arm"
+      }
+     ]
+    },
+    {
+     "number": 16955,
+     "title": "BUG: Test failure on ppc64le",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/16955",
+     "comments": 1,
+     "created_at": "2020-04-18T09:53:47Z",
+     "labels": [
+      {
+       "name": "Bug"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "module:test-suite"
+      }
+     ]
+    },
+    {
+     "number": 16371,
+     "title": "No hyperparameter optimization example/tutorial incorporating warmstart",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/16371",
+     "comments": 3,
+     "created_at": "2020-02-03T09:23:51Z",
+     "labels": [
+      {
+       "name": "Documentation"
+      },
+      {
+       "name": "help wanted"
+      }
+     ]
+    },
+    {
+     "number": 16370,
+     "title": "Lack of comparisons between regression forest split criteria",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/16370",
+     "comments": 7,
+     "created_at": "2020-02-03T05:05:09Z",
+     "labels": [
+      {
+       "name": "Documentation"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "module:ensemble"
+      }
+     ]
+    },
+    {
+     "number": 16301,
+     "title": "Factory-style construction of composite estimators",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/16301",
+     "comments": 22,
+     "created_at": "2020-01-30T08:58:39Z",
+     "labels": [
+      {
+       "name": "API"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "RFC"
+      }
+     ]
+    },
+    {
+     "number": 16051,
+     "title": "[ENH] ICA based on AJD (SOBI, AMUSE, NSS)",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/16051",
+     "comments": 12,
+     "created_at": "2020-01-08T10:56:05Z",
+     "labels": [
+      {
+       "name": "New Feature"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "module:decomposition"
+      }
+     ]
+    },
+    {
+     "number": 16050,
+     "title": "[Feature Request] Add class_weight parameter for multiclass wrappers",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/16050",
+     "comments": 8,
+     "created_at": "2020-01-08T10:18:31Z",
+     "labels": [
+      {
+       "name": "New Feature"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "module:multiclass"
+      }
+     ]
+    },
+    {
+     "number": 15821,
+     "title": "test_uniform_grid[barnes_hut] can fail on aarch64",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/15821",
+     "comments": 4,
+     "created_at": "2019-12-07T18:20:53Z",
+     "labels": [
+      {
+       "name": "Bug"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "arch:arm"
+      },
+      {
+       "name": "module:test-suite"
+      }
+     ]
+    },
+    {
+     "number": 15287,
+     "title": "[AgglomerativeClustering] should be lax about precomputed distances",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/15287",
+     "comments": 6,
+     "created_at": "2019-10-18T05:59:03Z",
+     "labels": [
+      {
+       "name": "Enhancement"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "module:cluster"
+      }
+     ]
+    },
+    {
+     "number": 14947,
+     "title": "feature: verbose flag in cluster.DBscan",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/14947",
+     "comments": 7,
+     "created_at": "2019-09-10T20:16:53Z",
+     "labels": [
+      {
+       "name": "Enhancement"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "module:cluster"
+      }
+     ]
+    },
+    {
+     "number": 14829,
+     "title": "OpenML: avoid warning when all versions are inactive",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/14829",
+     "comments": 6,
+     "created_at": "2019-08-28T07:29:41Z",
+     "labels": [
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "module:datasets"
+      }
+     ]
+    },
+    {
+     "number": 14747,
+     "title": "Tree: node_value could be float instead of double",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/14747",
+     "comments": 2,
+     "created_at": "2019-08-24T09:27:26Z",
+     "labels": [
+      {
+       "name": "Enhancement"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "module:tree"
+      }
+     ]
+    },
+    {
+     "number": 14559,
+     "title": "CountVectorizer sets self.vocabulary_ in transform",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/14559",
+     "comments": 8,
+     "created_at": "2019-08-02T19:36:04Z",
+     "labels": [
+      {
+       "name": "API"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "module:feature_extraction"
+      }
+     ]
+    },
+    {
+     "number": 14468,
+     "title": "Support Mini-Batch gradient descent",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/14468",
+     "comments": 14,
+     "created_at": "2019-07-25T08:18:50Z",
+     "labels": [
+      {
+       "name": "New Feature"
+      },
+      {
+       "name": "Moderate"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "module:linear_model"
+      }
+     ]
+    },
+    {
+     "number": 14253,
+     "title": "Use different `estimator` for different features in IterativeImputer",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/14253",
+     "comments": 4,
+     "created_at": "2019-07-04T00:27:38Z",
+     "labels": [
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "Hard"
+      },
+      {
+       "name": "module:impute"
+      }
+     ]
+    },
+    {
+     "number": 14139,
+     "title": "Suggestion: Linear Subspace Classifier",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/14139",
+     "comments": 6,
+     "created_at": "2019-06-21T13:44:14Z",
+     "labels": [
+      {
+       "name": "New Feature"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "Needs Benchmarks"
+      },
+      {
+       "name": "module:linear_model"
+      }
+     ]
+    },
+    {
+     "number": 14057,
+     "title": "All tests in `check_estimator` are disabled if `X_types` does not include `\"2darray\"`",
+     "html_url": "https://github.com/scikit-learn/scikit-learn/issues/14057",
+     "comments": 20,
+     "created_at": "2019-06-10T14:06:14Z",
+     "labels": [
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "module:utils"
+      },
+      {
+       "name": "Developer API"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "jupyterlab/jupyterlab": {
+  "repo": {
+   "full_name": "jupyterlab/jupyterlab",
+   "description": "JupyterLab computational environment.",
+   "language": "TypeScript",
+   "stargazers_count": 15428,
+   "html_url": "https://github.com/jupyterlab/jupyterlab"
+  },
+  "community": {
+   "files": {
+    "contributing": {
+     "url": "https://api.github.com/repos/jupyterlab/jupyterlab/contents/CONTRIBUTING.md",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/blob/main/CONTRIBUTING.md"
+    }
+   }
+  },
+  "labelled": {
+   "total_count": 57
+  },
+  "free": {
+   "total_count": 37,
+   "items": [
+    {
+     "number": 14965,
+     "title": "Jupyter Lab does not find extensions",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/14965",
+     "comments": 23,
+     "created_at": "2023-08-13T09:05:13Z",
+     "labels": [
+      {
+       "name": "bug"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "status:Needs Discussion"
+      },
+      {
+       "name": "tag:Extensions"
+      },
+      {
+       "name": "os:macos"
+      }
+     ]
+    },
+    {
+     "number": 14347,
+     "title": "Trusting notebook in RTC mode leads to `File Changed` dialog",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/14347",
+     "comments": 0,
+     "created_at": "2023-04-08T21:59:01Z",
+     "labels": [
+      {
+       "name": "bug"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "tag:Real Time Collaboration"
+      }
+     ]
+    },
+    {
+     "number": 14180,
+     "title": "No update if hidden feature for `UseSignal`",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/14180",
+     "comments": 1,
+     "created_at": "2023-03-13T13:48:07Z",
+     "labels": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "tag:Performance"
+      }
+     ]
+    },
+    {
+     "number": 13087,
+     "title": "Jupyterlab Terminal default spacing problem",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/13087",
+     "comments": 6,
+     "created_at": "2022-09-14T01:23:42Z",
+     "labels": [
+      {
+       "name": "bug"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "os:windows"
+      }
+     ]
+    },
+    {
+     "number": 12375,
+     "title": "View and render markdown content based on locale",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/12375",
+     "comments": 5,
+     "created_at": "2022-04-07T15:37:30Z",
+     "labels": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "feature"
+      }
+     ]
+    },
+    {
+     "number": 12172,
+     "title": "Run scripts from file editor",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/12172",
+     "comments": 13,
+     "created_at": "2022-03-04T23:03:55Z",
+     "labels": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "pkg:fileeditor"
+      }
+     ]
+    },
+    {
+     "number": 10964,
+     "title": "Not consistent output of URLExt.join for Windows / Unix",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/10964",
+     "comments": 6,
+     "created_at": "2021-08-30T20:25:04Z",
+     "labels": [
+      {
+       "name": "bug"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "trigent: triage"
+      }
+     ]
+    },
+    {
+     "number": 8776,
+     "title": "Switch to using gifs in Jupyterlab documentation",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/8776",
+     "comments": 13,
+     "created_at": "2020-08-06T16:34:25Z",
+     "labels": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "documentation"
+      }
+     ]
+    },
+    {
+     "number": 8750,
+     "title": "Test against JupyterHub in CI",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/8750",
+     "comments": 1,
+     "created_at": "2020-07-31T14:48:33Z",
+     "labels": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "tag:DevOps"
+      }
+     ]
+    },
+    {
+     "number": 15436,
+     "title": "Relative line number",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/15436",
+     "comments": 13,
+     "created_at": "2020-06-15T15:55:46Z",
+     "labels": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "tag:Extension Idea"
+      }
+     ]
+    },
+    {
+     "number": 8457,
+     "title": "Feature suggestion: visually distinguish (color) cells with a tag",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/8457",
+     "comments": 24,
+     "created_at": "2020-05-22T07:46:26Z",
+     "labels": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "good first issue"
+      },
+      {
+       "name": "tag:Design System CSS"
+      },
+      {
+       "name": "pkg:celltags"
+      }
+     ]
+    },
+    {
+     "number": 7755,
+     "title": "Support copying files between drives",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/7755",
+     "comments": 1,
+     "created_at": "2020-01-08T16:17:41Z",
+     "labels": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "help wanted"
+      }
+     ]
+    },
+    {
+     "number": 7702,
+     "title": "multi-key shortcuts with different modifiers in each don't work",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/7702",
+     "comments": 15,
+     "created_at": "2019-12-26T18:18:03Z",
+     "labels": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "pkg:shortcuts"
+      },
+      {
+       "name": "good first issue"
+      },
+      {
+       "name": "tag:Keyboard"
+      }
+     ]
+    },
+    {
+     "number": 7330,
+     "title": "Turning off session restore",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/7330",
+     "comments": 26,
+     "created_at": "2019-10-11T18:34:00Z",
+     "labels": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "tag:Server Change"
+      }
+     ]
+    },
+    {
+     "number": 7025,
+     "title": "Windows 10: Permission Error when Extensions Manager is updating (Error 500)",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/7025",
+     "comments": 8,
+     "created_at": "2019-08-15T23:05:27Z",
+     "labels": [
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "documentation"
+      }
+     ]
+    },
+    {
+     "number": 6932,
+     "title": "Add a button to file open dialog to convert backslashes to forward slashes",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/6932",
+     "comments": 6,
+     "created_at": "2019-08-02T05:44:45Z",
+     "labels": [
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "tag:Design and UX"
+      },
+      {
+       "name": "pkg:filebrowser"
+      }
+     ]
+    },
+    {
+     "number": 6418,
+     "title": "Handle width and height metadata also for SVGs (and maybe PDFs)",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/6418",
+     "comments": 3,
+     "created_at": "2019-05-27T13:58:40Z",
+     "labels": [
+      {
+       "name": "help wanted"
+      }
+     ]
+    },
+    {
+     "number": 6300,
+     "title": "Logout button cannot be hidden",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/6300",
+     "comments": 4,
+     "created_at": "2019-05-02T07:49:34Z",
+     "labels": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "tag:Feature Parity"
+      }
+     ]
+    },
+    {
+     "number": 6124,
+     "title": "Suggestion for workspace interface",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/6124",
+     "comments": 3,
+     "created_at": "2019-03-22T19:23:08Z",
+     "labels": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "Tag:Workspaces"
+      }
+     ]
+    },
+    {
+     "number": 6112,
+     "title": "Is any way to highlight the selected word",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/6112",
+     "comments": 31,
+     "created_at": "2019-03-21T00:57:00Z",
+     "labels": [
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "tag:Extension Idea"
+      }
+     ]
+    },
+    {
+     "number": 5504,
+     "title": "Syntax highlighting for Stan",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/5504",
+     "comments": 58,
+     "created_at": "2018-10-17T12:54:20Z",
+     "labels": [
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "pkg:codemirror"
+      }
+     ]
+    },
+    {
+     "number": 5413,
+     "title": "Limiting file upload size",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/5413",
+     "comments": 8,
+     "created_at": "2018-10-01T23:02:20Z",
+     "labels": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "pkg:filebrowser"
+      }
+     ]
+    },
+    {
+     "number": 5265,
+     "title": "Cyclic symbolic links cause a 500 Error",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/5265",
+     "comments": 0,
+     "created_at": "2018-09-04T22:42:49Z",
+     "labels": [
+      {
+       "name": "bug"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "pkg:filebrowser"
+      }
+     ]
+    },
+    {
+     "number": 4758,
+     "title": "Showing whether a notebook is busy in the tabs icons",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/4758",
+     "comments": 21,
+     "created_at": "2018-06-21T12:24:50Z",
+     "labels": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "tag:Feature Parity"
+      },
+      {
+       "name": "tag:Design and UX"
+      },
+      {
+       "name": "tag:Accessibility"
+      }
+     ]
+    },
+    {
+     "number": 4700,
+     "title": "Suppress notebook output and show output in connected console?",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/4700",
+     "comments": 12,
+     "created_at": "2018-06-08T19:26:39Z",
+     "labels": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "pkg:notebook"
+      },
+      {
+       "name": "pkg:shortcuts"
+      },
+      {
+       "name": "good first issue"
+      }
+     ]
+    },
+    {
+     "number": 4563,
+     "title": "Automatic export to executable script by default",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/4563",
+     "comments": 10,
+     "created_at": "2018-05-13T21:48:31Z",
+     "labels": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "pkg:notebook"
+      },
+      {
+       "name": "good first issue"
+      }
+     ]
+    },
+    {
+     "number": 3846,
+     "title": "Jupyter misdisplying Python lists with Arabic and alphanumeric elements",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/3846",
+     "comments": 32,
+     "created_at": "2018-02-09T14:51:00Z",
+     "labels": [
+      {
+       "name": "bug"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "pkg:services"
+      }
+     ]
+    },
+    {
+     "number": 3268,
+     "title": "Choose maximum output length (before scrolling) in settings",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/3268",
+     "comments": 1,
+     "created_at": "2017-11-21T09:37:27Z",
+     "labels": [
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "pkg:notebook"
+      },
+      {
+       "name": "tag:Settings"
+      },
+      {
+       "name": "pkg:outputarea"
+      }
+     ]
+    },
+    {
+     "number": 2968,
+     "title": "FileBrowser example to view images (and other MIME types)",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/2968",
+     "comments": 11,
+     "created_at": "2017-09-05T20:38:33Z",
+     "labels": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "tag:Examples"
+      }
+     ]
+    },
+    {
+     "number": 2767,
+     "title": "Excel viewer plugin",
+     "html_url": "https://github.com/jupyterlab/jupyterlab/issues/2767",
+     "comments": 6,
+     "created_at": "2017-07-31T13:53:36Z",
+     "labels": [
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "tag:Extensions"
+      },
+      {
+       "name": "tag:Extension Idea"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "zulip/zulip": {
+  "repo": {
+   "full_name": "zulip/zulip",
+   "description": "Zulip server and web application. Open-source team chat that helps teams stay productive and focused.",
+   "language": "Python",
+   "stargazers_count": 26323,
+   "html_url": "https://github.com/zulip/zulip"
+  },
+  "community": {
+   "files": {
+    "contributing": {
+     "url": "https://api.github.com/repos/zulip/zulip/contents/CONTRIBUTING.md",
+     "html_url": "https://github.com/zulip/zulip/blob/main/CONTRIBUTING.md"
+    }
+   }
+  },
+  "labelled": {
+   "total_count": 70
+  },
+  "free": {
+   "total_count": 1,
+   "items": [
+    {
+     "number": 16094,
+     "title": "i18n: Fix internationalization on /stats",
+     "html_url": "https://github.com/zulip/zulip/issues/16094",
+     "comments": 16,
+     "created_at": "2020-08-10T23:30:07Z",
+     "labels": [
+      {
+       "name": "bug"
+      },
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "area: internationalization"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "microsoft/vscode": {
+  "repo": {
+   "full_name": "microsoft/vscode",
+   "description": "Visual Studio Code",
+   "language": "TypeScript",
+   "stargazers_count": 195716,
+   "html_url": "https://github.com/microsoft/vscode"
+  },
+  "community": {
+   "files": {
+    "contributing": {
+     "url": "https://api.github.com/repos/microsoft/vscode/contents/CONTRIBUTING.md",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/CONTRIBUTING.md"
+    }
+   }
+  },
+  "labelled": {
+   "total_count": 441
+  },
+  "free": {
+   "total_count": 3,
+   "items": [
+    {
+     "number": 199953,
+     "title": "Aux window: should change the cursor style within the dropping area",
+     "html_url": "https://github.com/microsoft/vscode/issues/199953",
+     "comments": 8,
+     "created_at": "2023-12-04T13:54:16Z",
+     "labels": [
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "feature-request"
+      },
+      {
+       "name": "workbench-dnd"
+      },
+      {
+       "name": "workbench-auxwindow"
+      }
+     ]
+    },
+    {
+     "number": 127764,
+     "title": "Support using option key on MacOS for Escape-Codes",
+     "html_url": "https://github.com/microsoft/vscode/issues/127764",
+     "comments": 4,
+     "created_at": "2021-07-01T11:36:31Z",
+     "labels": [
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "feature-request"
+      },
+      {
+       "name": "upstream"
+      },
+      {
+       "name": "macos"
+      },
+      {
+       "name": "upstream-issue-linked"
+      },
+      {
+       "name": "terminal-input"
+      }
+     ]
+    },
+    {
+     "number": 36249,
+     "title": "Terminal should support workbench.fontAliasing",
+     "html_url": "https://github.com/microsoft/vscode/issues/36249",
+     "comments": 12,
+     "created_at": "2017-10-13T18:43:13Z",
+     "labels": [
+      {
+       "name": "help wanted"
+      },
+      {
+       "name": "feature-request"
+      },
+      {
+       "name": "upstream"
+      },
+      {
+       "name": "upstream-issue-linked"
+      },
+      {
+       "name": "terminal-rendering"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

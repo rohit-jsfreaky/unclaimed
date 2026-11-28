@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../templates/note.tsx",
+    "id": "unclaimed.Note",
+    "version": "1.0.0",
+    "sha256": "1a51923f678ba42a6ce812782e1668dbf591544520439d0573150d8cda2b6468"
+  },
+  "values": {
+    "event": "Open Source Sprint Night (sample)",
+    "when": "Thursday 3 December, 18:30–21:30",
+    "where": "Room 2.14, the community hall",
+    "host": "Hosted by the Thursday Coders meetup (sample)",
+    "note": "Bring a laptop with git and Python or Node installed. Mentors from two of the projects will be there.",
+    "labels": "good first issue, help wanted",
+    "checked": "2026-11-29 02:40 IST",
+    "date": "2026-11-29",
+    "totals": {
+      "repos": 4,
+      "labelled": 737,
+      "free": 129
+    },
+    "repos": [
+      {
+        "name": "scikit-learn/scikit-learn",
+        "description": "scikit-learn: machine learning in Python",
+        "language": "Python",
+        "stars": 68356,
+        "url": "https://github.com/scikit-learn/scikit-learn",
+        "contributing": "https://github.com/scikit-learn/scikit-learn/blob/main/CONTRIBUTING.md",
+        "labelled": 169,
+        "free": 88,
+        "issues": [
+          {
+            "number": 35497,
+            "title": "Fix broken links in the documentation",
+            "url": "https://github.com/scikit-learn/scikit-learn/issues/35497",
+            "labels": [
+              "Sprint",
+              "good first issue",
+              "Needs Decision",
+              "Meta-issue"
+            ],
+            "comments": 2,
+            "age": "6 days"
+          },
+          {
+            "number": 29133,
+            "title": "FEAT Allow the vector-form representation of symetric distance matrices as input",
+            "url": "https://github.com/scikit-learn/scikit-learn/issues/29133",
+            "labels": [
+              "New Feature",
+              "Performance",
+              "help wanted",
+              "Hard"
+            ],
+            "comments": 8,
+            "age": "3 years"
+          },
+          {
+            "number": 27882,
+            "title": "[RFC] Varying the number of outputs considered for splitting in Multi Output Decision Trees",
+            "url": "https://github.com/scikit-learn/scikit-learn/issues/27882",
+            "labels": [
+              "New Feature",
+              "help wanted"
+            ],
+            "comments": 9,
+            "age": "3 years"
+          },
+          {
+            "number": 23180,
+            "title": "Investigate SAG/SAGA solver",
+            "url": "https://github.com/scikit-learn/scikit-learn/issues/23180",
+            "labels": [
+              "Bug",
+              "Moderate",
+              "help wanted",
+              "module:linear_model"
+            ],
+            "comments": 10,
+            "age": "5 years"
+          },
+          {
+            "number": 22881,
+            "title": "Improve tests to make them run on variously typed data using the `global_dtype` fixture",
+            "url": "https://github.com/scikit-learn/scikit-learn/issues/22881",
+            "labels": [
+              "help wanted",
+              "Hard",
+              "module:test-suite",
+              "Meta-issue"
+            ],
+            "comments": 13,
+            "age": "5 years"
+          },
+          {
+            "number": 21665,
+            "title": "Mean Standardized Log Loss (MSLL) for uncertainty aware regression models",
+            "url": "https://github.com/scikit-learn/scikit-learn/issues/21665",
+            "labels": [
+              "New Feature",
+              "help wanted",
+              "module:gaussian_process",
+              "module:metrics"
+            ],
+            "comments": 17,
+            "age": "5 years"
+          },
+          {
+            "number": 20132,
+            "title": "Alternative solvers for QuantileRegressor",
+            "url": "https://github.com/scikit-learn/scikit-learn/issues/20132",
+            "labels": [
+              "New Feature",
+              "Moderate",
+              "help wanted",
+              "module:linear_model"
+            ],
+            "comments": 20,
+            "age": "6 years"
+          },
+          {
+            "number": 20032,
+            "title": "LatentDirichletAllocation uses inconsistent normalization for test perplexity in the components_ variable",
+            "url": "https://github.com/scikit-learn/scikit-learn/issues/20032",
+            "labels": [
+              "Bug",
+              "help wanted",
+              "module:decomposition"
+            ],
+            "comments": 2,
+            "age": "6 years"
+          }
+        ]
+      },
+      {
+        "name": "jupyterlab/jupyterlab",
+        "description": "JupyterLab computational environment.",
+        "language": "TypeScript",
+        "stars": 15428,
+        "url": "https://github.com/jupyterlab/jupyterlab",
+        "contributing": "https://github.com/jupyterlab/jupyterlab/blob/main/CONTRIBUTING.md",
+        "labelled": 57,
+        "free": 37,
+        "issues": [
+          {
+            "number": 8457,
+            "title": "Feature suggestion: visually distinguish (color) cells with a tag",
+            "url": "https://github.com/jupyterlab/jupyterlab/issues/8457",
+            "labels": [
+              "enhancement",
+              "good first issue",
+              "tag:Design System CSS",
+              "pkg:celltags"
+            ],
+            "comments": 24,
+            "age": "7 years"
+          },
+          {
+            "number": 7702,
+            "title": "multi-key shortcuts with different modifiers in each don't work",
+            "url": "https://github.com/jupyterlab/jupyterlab/issues/7702",
+            "labels": [
+              "enhancement",
+              "pkg:shortcuts",
+              "good first issue",
+              "tag:Keyboard"
+            ],
+            "comments": 15,
+            "age": "7 years"
+          },
+          {
+            "number": 4700,
+            "title": "Suppress notebook output and show output in connected console?",
+            "url": "https://github.com/jupyterlab/jupyterlab/issues/4700",
+            "labels": [
+              "enhancement",
+              "pkg:notebook",
+              "pkg:shortcuts",
+              "good first issue"
+            ],
+            "comments": 12,
+            "age": "9 years"
+          },
+          {
+            "number": 4563,
+            "title": "Automatic export to executable script by default",
+            "url": "https://github.com/jupyterlab/jupyterlab/issues/4563",
+            "labels": [
+              "enhancement",
+              "pkg:notebook",
+              "good first issue"
+            ],
+            "comments": 10,
+            "age": "9 years"
+          },
+          {
+            "number": 14965,
+            "title": "Jupyter Lab does not find extensions",
+            "url": "https://github.com/jupyterlab/jupyterlab/issues/14965",
+            "labels": [
+              "bug",
+              "help wanted",
+              "status:Needs Discussion",
+              "tag:Extensions"
+            ],
+            "comments": 23,
+            "age": "3 years"
+          },
+          {
+            "number": 14347,
+            "title": "Trusting notebook in RTC mode leads to `File Changed` dialog",
+            "url": "https://github.com/jupyterlab/jupyterlab/issues/14347",
+            "labels": [
+              "bug",
+              "help wanted",
+              "tag:Real Time Collaboration"
+            ],
+            "comments": 0,
+            "age": "4 years"
+          },
+          {
+            "number": 14180,
+            "title": "No update if hidden feature for `UseSignal`",
+            "url": "https://github.com/jupyterlab/jupyterlab/issues/14180",
+            "labels": [
+              "enhancement",
+              "help wanted",
+              "tag:Performance"
+            ],
+            "comments": 1,
+            "age": "4 years"
+          },
+          {
+            "number": 13087,
+            "title": "Jupyterlab Terminal default spacing problem",
+            "url": "https://github.com/jupyterlab/jupyterlab/issues/13087",
+            "labels": [
+              "bug",
+              "help wanted",
+              "os:windows"
+            ],
+            "comments": 6,
+            "age": "4 years"
+          }
+        ]
+      },
+      {
+        "name": "zulip/zulip",
+        "description": "Zulip server and web application. Open-source team chat that helps teams stay productive and focused.",
+        "language": "Python",
+        "stars": 26323,
+        "url": "https://github.com/zulip/zulip",
+        "contributing": "https://github.com/zulip/zulip/blob/main/CONTRIBUTING.md",
+        "labelled": 70,
+        "free": 1,
+        "issues": [
+          {
+            "number": 16094,
+            "title": "i18n: Fix internationalization on /stats",
+            "url": "https://github.com/zulip/zulip/issues/16094",
+            "labels": [
+              "bug",
+              "help wanted",
+              "area: internationalization"
+            ],
+            "comments": 16,
+            "age": "6 years"
+          }
+        ]
+      },
+      {
+        "name": "microsoft/vscode",
+        "description": "Visual Studio Code",
+        "language": "TypeScript",
+        "stars": 195716,
+        "url": "https://github.com/microsoft/vscode",
+        "contributing": "https://github.com/microsoft/vscode/blob/main/CONTRIBUTING.md",
+        "labelled": 441,
+        "free": 3,
+        "issues": [
+          {
+            "number": 199953,
+            "title": "Aux window: should change the cursor style within the dropping area",
+            "url": "https://github.com/microsoft/vscode/issues/199953",
+            "labels": [
+              "help wanted",
+              "feature-request",
+              "workbench-dnd",
+              "workbench-auxwindow"
+            ],
+            "comments": 8,
+            "age": "3 years"
+          },
+          {
+            "number": 127764,
+            "title": "Support using option key on MacOS for Escape-Codes",
+            "url": "https://github.com/microsoft/vscode/issues/127764",
+            "labels": [
+              "help wanted",
+              "feature-request",
+              "upstream",
+              "macos"
+            ],
+            "comments": 4,
+            "age": "5 years"
+          },
+          {
+            "number": 36249,
+            "title": "Terminal should support workbench.fontAliasing",
+            "url": "https://github.com/microsoft/vscode/issues/36249",
+            "labels": [
+              "help wanted",
+              "feature-request",
+              "upstream",
+              "upstream-issue-linked"
+            ],
+            "comments": 12,
+            "age": "9 years"
+          }
+        ]
+      }
+    ]
+  }
+}
